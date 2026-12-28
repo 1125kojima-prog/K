@@ -1,0 +1,5 @@
+name: "clean_slide_design"
+title: "Clean Slide Design"
+description: "Make slides and presentation documents with subtraction-based design: white background, one accent color, no decoration. Use whenever creating or revising slides, decks, or presentation-style documents for the user."
+category: "Work and knowledge"
+include_in_prompt: true
